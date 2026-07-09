@@ -1,10 +1,3 @@
-# BÀI TẬP VỀ NHÀ - SESSION 03
-
-* **Họ và tên:** Nguyễn Quang Anh
-* **Mã sinh viên:** N24DTCN001
-* **Tên file quy định:** SS03_HW04_NguyenQuangAnh_N24DTCN001.md
-
----
 
 ## BÀI 4: Phân tích & Lựa chọn (Kỹ thuật Prompt lặp và tối ưu - Iterative Prompting)
 
